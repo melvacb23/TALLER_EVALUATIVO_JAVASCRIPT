@@ -1,0 +1,18 @@
+body {
+  background-color: #f8f9fa;
+}
+
+.logo {
+  width: 100px;
+  margin: 15px 0;
+}
+
+button {
+  border: none;
+  background: transparent;
+}
+
+.card {
+  max-width: 400px;
+  margin: 0 auto;
+}
